@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data (raw survey data is licensed/restricted and too large for git)
+data/raw/
+data/interim/
+data/processed/
+
+# Model checkpoints and large artifacts
+models/*
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# macOS
+.DS_Store
