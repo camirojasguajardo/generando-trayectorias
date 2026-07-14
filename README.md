@@ -40,7 +40,8 @@ están incluidos en este repo (`data/` está en `.gitignore`).
 
 ```text
 notebooks/        los tres notebooks de arriba
-src/ukhls_gen/     lógica reutilizable que los notebooks orquestan
+src/ukhls_gen/     implementaciones de los modelos (baseline.py, cvae.py, gcvae.py)
+                   y el resto de la lógica reutilizable que los notebooks orquestan
 docs/
   findings.md                    hallazgos de las tres partes del trabajo
   common_variables_indresp.md    ficha de las 444 variables comunes a las 15 olas
