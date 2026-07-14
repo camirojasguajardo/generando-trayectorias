@@ -18,6 +18,9 @@ data/processed/
 models/*
 !models/.gitkeep
 
+# Scripts sueltos de exploracion (no los llama ningun notebook)
+scripts_tmp/
+
 # Jupyter
 .ipynb_checkpoints/
 notebooks/.ipynb_checkpoints/
